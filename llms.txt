@@ -1,0 +1,19 @@
+# queued-appointment-notifications-java
+
+> Queue patient-safe appointment updates and deliver them to realtime channels from one Java service.
+
+## What this repository proves
+
+User outcome: Keep appointment prompts queued until a worker publishes them to the patient's app channel.
+Use case: durable appointment notices
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiTransport.BASE_URL`
+
+Infrai capabilities used: queue.publish, queue.consume, realtime.publish
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/health/AppointmentNotificationsTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
